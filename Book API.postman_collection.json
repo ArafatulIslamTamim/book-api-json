@@ -1,0 +1,30 @@
+{
+	"info": {
+		"_postman_id": "f4d7804b-1a3d-4413-b573-3c318c6e3efe",
+		"name": "Book API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "47115333",
+		"_collection_link": "https://www.postman.com/workspace/Personal-Workspace~158b2dbe-0fea-49b0-a0d6-b1642d1dba25/collection/47115333-f4d7804b-1a3d-4413-b573-3c318c6e3efe?action=share&source=collection_link&creator=47115333"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8000/books",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"tittle\":\"xyz\",\r\n    \"author\":\"Tamim\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8000/books/2",
+				"description": "book api"
+			},
+			"response": []
+		}
+	]
+}
